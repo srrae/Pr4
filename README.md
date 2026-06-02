@@ -2,8 +2,6 @@
 
 **Autors:** Joel Serrano i Ana Jimenez
 
-**Data:** 17 de Març de 2026
-
 **Microcontrolador:** ESP32-S3-DevKitC-1
 
 ---
